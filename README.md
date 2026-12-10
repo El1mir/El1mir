@@ -22,18 +22,33 @@
 > 我喜欢把想法做成真正可用的软件，关注体验、性能和开源协作。  
 > I turn ideas into useful software with a focus on experience, performance, and open-source collaboration.
 
-## 🛠️ 当前状态 · Now building
+## 🧭 现在在做 · Now building
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=800&color=00D4FF&center=true&vCenter=true&width=820&lines=Optimizing+DSH+workflow;Maintaining+DSH+router+suites;Developing+KouriChat+1.5;Developing+Kouri+Note" alt="Current projects animated status / 当前项目动态状态" />
+</div>
+
+<table align="center">
+  <tr>
+    <td width="50%"><b>🔧 Build</b><br />把想法快速做成可用工具，持续打磨 API、自动化和开发体验。<br /><sub>Shipping useful tools, APIs, and workflow automation.</sub></td>
+    <td width="50%"><b>🌐 Open source</b><br />参与 KouriChat、Billion Context、DSH Better Display 等项目。<br /><sub>Contributing where tooling meets real users.</sub></td>
+  </tr>
+</table>
+
+## 📊 编程用量 · Vibe Usage
+
+<div align="center">
+  <a href="https://vibefriends.com/usage"><img src="https://img.shields.io/badge/Vibe%20Usage-Open%20dashboard-0F766E?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Open Vibe Usage dashboard" /></a>
+  <br />
+  <sub>在 VibeFriends 查看 AI 编程工具用量 · Track AI coding tool usage on VibeFriends</sub>
 </div>
 
 ## 📬 联系我 · Say hello
 
 <div align="center">
   <a href="mailto:2247335689@qq.com"><img src="https://img.shields.io/badge/QQ-2247335689-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" alt="QQ 2247335689" /></a>
-  <a href="mailto:2247335689@qq.com"><img src="https://img.shields.io/badge/Email-2247335689%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email 2247335689 at qq.com" /></a>
   <a href="mailto:Eliver52@outlook.com"><img src="https://img.shields.io/badge/Email-Eliver52%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email Eliver52 at outlook.com" /></a>
+  <a href="https://github.com/El1mir?tab=followers"><img src="https://img.shields.io/github/followers/El1mir?style=for-the-badge&label=Followers&logo=github" alt="GitHub followers" /></a>
 </div>
 
 ## ⚡ 技术栈 · Stack I use
@@ -47,7 +62,7 @@
   <img src="https://img.shields.io/badge/1Panel-Server%20Panel-111827?style=for-the-badge&logo=linux&logoColor=7CFFCB" alt="1Panel" />
 </div>
 
-## 🧠 模型与 Vibe Coffee · Models + Vibe Coffee
+## 🧠 常用模型 · AI models
 
 <div align="center">
   <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,claude,gemini,grok,deepseek&perline=5" alt="OpenAI ChatGPT, Claude, Gemini, Grok, DeepSeek" />
@@ -56,12 +71,6 @@
 <div align="center">
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/qwen-color.svg" width="44" height="44" alt="Qwen" />
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/zhipu-color.svg" width="44" height="44" alt="GLM / Zhipu" />
-</div>
-
-<div align="center">
-  <a href="https://vibecafe.ai/@vibe_a261ed?ref=badge"><img src="https://vibecafe.ai/@vibe_a261ed/badge/token" alt="Vibe Coffee token usage / Token 用量" /></a>
-  <a href="https://vibecafe.ai/@vibe_a261ed?ref=badge"><img src="https://vibecafe.ai/@vibe_a261ed/badge/cost" alt="Vibe Coffee cost usage / 成本用量" /></a>
-  <a href="https://vibecafe.ai/@vibe_a261ed?ref=badge"><img src="https://vibecafe.ai/@vibe_a261ed/badge/hours" alt="Vibe Coffee hours usage / 小时用量" /></a>
 </div>
 
 ## 📊 贡献驾驶舱 · Contribution cockpit
